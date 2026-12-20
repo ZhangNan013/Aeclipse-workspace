@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 2 elements to &apos;DrawText/src/com.example.drawtext&apos;&#x0D;&#x0A;－ 原始项目：“Path”&#x0D;&#x0A;－ 目标元素：“DrawText/src/com.example.drawtext”&#x0D;&#x0A;－ 原始元素：&#x0D;&#x0A;     com.example.path.MyView.java&#x0D;&#x0A;     com.example.path.MainActivity.java" description="复制编译单元" destination="=DrawText/src&lt;com.example.drawtext" element1="/src&lt;com.example.path{MyView.java" element2="/src&lt;com.example.path{MainActivity.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1677833928577" units="2" version="1.0"/>
+</session>

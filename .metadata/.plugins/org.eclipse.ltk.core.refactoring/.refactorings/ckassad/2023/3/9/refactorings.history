@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 2 elements to &apos;Path/src/com.example.path&apos;&#x0D;&#x0A;－ 原始项目：“ckassad”&#x0D;&#x0A;－ 目标元素：“Path/src/com.example.path”&#x0D;&#x0A;－ 原始元素：&#x0D;&#x0A;     com.example.ckassad.MyView.java&#x0D;&#x0A;     com.example.ckassad.MainActivity.java" description="复制编译单元" destination="=Path/src&lt;com.example.path" element1="/src&lt;com.example.ckassad{MyView.java" element2="/src&lt;com.example.ckassad{MainActivity.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1677829468616" units="2" version="1.0"/>
+</session>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">GameA</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+      <string name="guess1">猜对次数：</string>
+         <string name="guess2">猜错次数：</string>
+         <string name="title">黑桃A猜猜看</string>
+         <string name="btn">重新开始</string>
+           <string name="tv">黑桃A猜猜看</string>
+            <string name="score">0</string>
+             <string name="title1">恭喜，你猜对了!</string>
+             <string name="title2">运气不好，你猜错了!</string>
+      
+
+</resources>

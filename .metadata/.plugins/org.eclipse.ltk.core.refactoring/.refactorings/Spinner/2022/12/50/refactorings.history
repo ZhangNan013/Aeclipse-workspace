@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;backsound.mid&apos; to &apos;raw&apos;&#x0D;&#x0A;－ 原始项目：“Spinner”&#x0D;&#x0A;－ 目标元素：“raw”&#x0D;&#x0A;－ 原始元素：“backsound.mid”" description="复制文件" element1="res/raw/backsound.mid" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1670398795322" target="/MediaPlayer/res/raw" units="0" version="1.0"/>
+</session>

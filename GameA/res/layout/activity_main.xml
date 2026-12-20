@@ -1,0 +1,120 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context=".MainActivity" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="10dp"
+        android:background="#96f4f0"
+        android:gravity="center_horizontal" >
+
+        <TextView
+            android:id="@+id/tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv"
+            android:textSize="20sp" >
+        </TextView>
+    </LinearLayout>
+
+    
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="35dp"
+        android:gravity="center_horizontal" >
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent" >
+
+            <TextView
+              
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="20dp"
+                android:background="#ffffff"
+                android:text="@string/guess1"
+                android:textSize="15sp" 
+                android:textColor="#dc5bdd"/>
+
+            <TextView
+                   android:id="@+id/scoretrue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="35dp"
+                android:textSize="15sp" 
+                android:text="@string/score"
+                android:textColor="#241e9d"/>
+
+            <TextView
+                
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="20dp"
+                android:background="#ffffff"
+                android:text="@string/guess2"
+                android:textSize="15sp" 
+                 android:textColor="#dc5bdd"/>
+
+            <TextView
+                  android:id="@+id/scorefalse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                   android:text="@string/score" 
+                    android:textColor="#241e9d"/>
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="35dp"
+        android:gravity="center_horizontal" >
+
+        <TableRow android:layout_width="match_parent" >
+
+            <ImageView
+                android:id="@+id/iv1"
+                android:layout_width="99dp"
+                android:layout_height="99dp"
+                android:src="@drawable/bg" />
+
+            <ImageView
+                android:id="@+id/iv2"
+                android:layout_width="99dp"
+                android:layout_height="99dp"
+                android:src="@drawable/bg" />
+
+            <ImageView
+                android:id="@+id/iv3"
+                android:layout_width="99dp"
+                android:layout_height="99dp"
+                android:src="@drawable/bg" />
+        </TableRow>
+    </TableLayout>
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="onbutton"
+        android:text="@string/btn" >
+    </Button>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" >
+    </TextView>
+
+</LinearLayout>

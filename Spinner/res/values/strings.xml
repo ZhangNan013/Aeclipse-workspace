@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Spinner</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+    <string-array name="sports">
+        <item >慢走</item>
+        <item >快走</item>
+        <item >跑步</item>
+        <item >打篮球</item>
+    </string-array>
+
+</resources>

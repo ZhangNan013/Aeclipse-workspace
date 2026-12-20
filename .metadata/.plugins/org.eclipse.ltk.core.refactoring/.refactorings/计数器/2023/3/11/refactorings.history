@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 2 elements to &apos;小球运动/src/com.example.test&apos;&#x0D;&#x0A;－ 原始项目：“计数器”&#x0D;&#x0A;－ 目标元素：“小球运动/src/com.example.test”&#x0D;&#x0A;－ 原始元素：&#x0D;&#x0A;     com.example.test.MainActivity.java&#x0D;&#x0A;     com.example.test.MyView.java" description="复制编译单元" destination="=小球运动/src&lt;com.example.test" element1="/src&lt;com.example.test{MainActivity.java" element2="/src&lt;com.example.test{MyView.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1678932789336" units="2" version="1.0"/>
+</session>

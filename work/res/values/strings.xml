@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">work</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="ID">"手机号/邮箱/QQ号"</string>
+    <string name="number">"密码"</string>
+    <string name="btn">"登录"</string>
+    <string name="zc">"注册"</string>
+    <string name="send">"发送"</string>
+    <string name="sends">"您没有输入内容，请输入内容"</string>
+    <string name="fail">发送成功"</string>
+    <string name="yx">斗地主</string>
+     <string name="message">好消息！！！</string>
+
+    <string-array name="menu">
+        <item>订阅号</item>
+        <item>张三丰</item>
+    </string-array>
+
+
+</resources>
